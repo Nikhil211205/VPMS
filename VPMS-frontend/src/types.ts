@@ -1,4 +1,4 @@
-export type VehicleType = "car" | "bike" | "truck"
+export type VehicleType = "Car" | "Bike" | "Truck" // ✅ Capitalized
 export type SlotType = "regular" | "ev" | "accessible"
 export type SlotStatus = "available" | "occupied" | "reserved"
 
